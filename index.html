@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hello World · mtt.qd.je</title>
+<meta name="description" content="mtt.qd.je — Hello, World. 你好，世界。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230476D0'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root { --capri: #0476D0; --capri-dark: #034d85; --ink: #0f172a; --muted: #475569; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                 "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: linear-gradient(180deg, var(--capri) 0%, #0367ab 100%);
+    color: #fff;
+    min-height: 100vh;
+  }
+  .hero {
+    min-height: 92vh;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    text-align: center; padding: 4rem 1.5rem;
+    background:
+      linear-gradient(180deg, rgba(4,118,208,.90) 0%, rgba(3,77,133,.95) 100%),
+      url('hero-abstract.webp') center / cover no-repeat;
+  }
+  .eyebrow {
+    letter-spacing: .4em; text-indent: .4em;
+    font-size: .85rem; opacity: .75; margin-bottom: 1.5rem;
+    animation: rise .8s ease both;
+  }
+  h1 {
+    font-size: clamp(3rem, 10vw, 6rem);
+    font-weight: 800; letter-spacing: -.02em; line-height: 1.05;
+    text-shadow: 0 4px 30px rgba(0,0,0,.25);
+    animation: rise .8s .1s ease both;
+  }
+  .cn {
+    font-size: clamp(1.8rem, 6vw, 3.2rem);
+    font-weight: 700; margin-top: 1rem;
+    text-shadow: 0 4px 24px rgba(0,0,0,.25);
+    animation: rise .8s .2s ease both;
+  }
+  .sub {
+    margin-top: 1.8rem; font-size: 1.05rem; line-height: 1.9;
+    opacity: .92; max-width: 34rem;
+    animation: rise .8s .3s ease both;
+  }
+  .scroll-hint {
+    margin-top: 3rem; font-size: .8rem; letter-spacing: .3em;
+    text-indent: .3em; opacity: .6;
+    animation: rise .8s .45s ease both, bob 2.4s 1.2s ease-in-out infinite;
+  }
+  .cards {
+    max-width: 1080px; margin: 0 auto;
+    padding: 5rem 1.5rem 6rem;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem;
+  }
+  .card {
+    background: #fff; color: var(--ink);
+    border-radius: 18px; padding: 2.2rem 1.8rem;
+    box-shadow: 0 20px 50px rgba(0,30,60,.25);
+    animation: rise .8s ease both;
+  }
+  .card:nth-child(2) { animation-delay: .12s; }
+  .card:nth-child(3) { animation-delay: .24s; }
+  .card .dot {
+    width: 44px; height: 44px; border-radius: 12px;
+    background: var(--capri); color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 1.2rem; margin-bottom: 1.2rem;
+  }
+  .card h2 { font-size: 1.15rem; margin-bottom: .6rem; }
+  .card p { color: var(--muted); line-height: 1.8; font-size: .95rem; }
+  .card code {
+    background: #f1f5f9; padding: .1em .45em; border-radius: 6px;
+    font-size: .85em; color: var(--capri-dark);
+  }
+  footer {
+    background: var(--capri-dark); color: rgba(255,255,255,.72);
+    text-align: center; padding: 2.2rem 1rem; font-size: .85rem;
+    letter-spacing: .05em;
+  }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(26px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes bob {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(8px); }
+  }
+  @media (max-width: 720px) {
+    .cards { grid-template-columns: 1fr; padding: 3.5rem 1.25rem 4rem; }
+    .hero { min-height: 88vh; }
+  }
+</style>
+</head>
+<body>
+
+  <header class="hero">
+    <p class="eyebrow">MTT.QD.JE</p>
+    <h1>Hello, World</h1>
+    <p class="cn">你好，世界</p>
+    <p class="sub">深色 · 简洁 · 快速 —— 从这里开始。<br>Welcome to my corner of the internet.</p>
+    <p class="scroll-hint">向下滚动 &#8595;</p>
+  </header>
+
+  <main>
+    <section class="cards">
+      <div class="card">
+        <div class="dot">1</div>
+        <h2>GitHub Pages 托管</h2>
+        <p>纯静态页面，全球 CDN 加速，访问极速稳定。</p>
+      </div>
+      <div class="card">
+        <div class="dot">2</div>
+        <h2>全站 HTTPS</h2>
+        <p>自动签发证书，全程加密传输，地址栏那把小锁一直都在。</p>
+      </div>
+      <div class="card">
+        <div class="dot">3</div>
+        <h2>卡布里蓝</h2>
+        <p><code>#0476D0</code> —— 像卡普里岛海水一样的蓝，深邃、干净、醒目。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 mtt.qd.je · Handcrafted with Capri Blue</footer>
+
+</body>
+</html>
